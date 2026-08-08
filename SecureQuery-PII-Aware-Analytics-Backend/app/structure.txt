@@ -1,0 +1,37 @@
+app/
+│
+├── api/
+│   ├── auth.py
+│   ├── upload.py
+│   └── qa.py
+│
+├── core/
+│   ├── config.py
+│   ├── security.py
+│   └── rate_limit.py
+│
+├── services/
+│   ├── pii_detector.py
+│   ├── dataset_service.py
+│   ├── analytics_service.py
+│   └── gemini_service.py
+│
+├── models/
+│   ├── user.py
+│   └── dataset.py
+│
+├── schemas/
+│   ├── auth.py
+│   ├── upload.py
+│   └── qa.py
+│
+├── db/
+│   ├── database.py
+│   └── session.py
+│
+├── tests/
+│   ├── test_auth.py
+│   ├── test_pii.py
+│   └── test_qa.py
+│
+└── main.py
